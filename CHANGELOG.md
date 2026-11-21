@@ -1,4 +1,4 @@
-## Shod's Create and Legendary Survival Overhaul 1.1 (unreleased, beta)
+## Shod's Legendary Survival Overhaul Integration 1.1 (unreleased, beta)
 
 <!-- Running log: every change that goes into the 1.1 jar is added here the same day.
      On release: drop "(unreleased, beta)". -->
@@ -12,7 +12,7 @@
 ### Compatibility
 - Same as 1.0.
 
-## Shod's Create and Legendary Survival Overhaul 1.0
+## Shod's Legendary Survival Overhaul Integration 1.0
 
 ### New
 - **Purified Water, a Create fluid.** A heated basin and mixer turn 1000 mB of water into 500 mB of Purified Water; a superheated basin (seething Blaze Burner) makes 1000 mB in a third of the time. The fluid only exists in pipes, tanks, Spouts and Item Drains. It has no block in the world. The Purified Water Bucket (1000 mB, filled by a Spout and emptied by an Item Drain) turns into plain water when you place it, because the water gets dirty when it touches the world; you get the empty bucket back. A Smart Fluid Pipe filtered with a Purified Water Bottle lets only Purified Water through.

@@ -1,5 +1,5 @@
 name: Bug report
-description: Something in Shod's Create and Legendary Survival Overhaul does not work
+description: Something in Shod's Legendary Survival Overhaul Integration does not work
 labels: ["bug"]
 body:
   - type: markdown

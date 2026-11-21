@@ -1,6 +1,6 @@
-# Shod's Create and Legendary Survival Overhaul
+# Shod's Legendary Survival Overhaul Integration
 
-Use Create machines to run the survival side of Legendary Survival Overhaul (LSO): purify water with a basin and bottle it, automate remedies with presses and deployers, turn seeds and string into heat and cold items, and keep warm next to your lava tanks.
+Brings Legendary Survival Overhaul (LSO) together with the mods around it. Run the survival side of LSO with **Create** machines (purify water with a basin and bottle it, automate remedies with presses and deployers, turn seeds and string into heat and cold items, and keep warm next to your lava tanks), with **Create: Dragons Plus** (freezing for cold items), with **Sophisticated Backpacks** and **Sophisticated Core** (backpack upgrades that drink and eat for you, and a hydrating Alchemy Upgrade), with **Create Stuff 'N Additions** (heat and cold resistance for the jetpacks) and with **JEI** (info pages).
 
 **This repository is the mod's little forum:** report bugs in [Issues](../../issues) and share feedback, ideas or questions in [Discussions](../../discussions). The source code is not published here.
 

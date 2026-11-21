@@ -1,6 +1,6 @@
 # Support
 
-Shod's Create and Legendary Survival Overhaul is a hobby mod with **best-effort support**: no deadlines and no guaranteed fixes.
+Shod's Legendary Survival Overhaul Integration is a hobby mod with **best-effort support**: no deadlines and no guaranteed fixes.
 
 - **Bugs:** open a [bug report](../../issues/new/choose) with your versions and `logs/latest.log`.
 - **Feedback, ideas and questions:** post in [Discussions](../../discussions).
